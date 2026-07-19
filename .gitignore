@@ -1,0 +1,24 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+out/
+prompt.txt
+
+# Editor backup / lock files
+*~
+.#*
+
+# Generated training artifacts
+outputs/
+unsloth_compiled_cache/
+CLAUDE.md
+history*.md
+.local
