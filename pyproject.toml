@@ -1,0 +1,24 @@
+[project]
+name = "llm-tune"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = "==3.12.*"
+dependencies = [
+    "unsloth>=2026.7.3",
+    "unsloth-zoo>=2026.7.3",
+    "datasets>=2.20.0",
+    "transformers>=5.14.1",
+    "torch>=2.10.0",
+    "bitsandbytes",
+    "torchvision",
+    "pgpy>=0.6.0",
+]
+[tool.uv]
+# サポートする環境を Linux（かつ特定のアーキテクチャやPython等）のみに制限
+environments = [
+    "sys_platform == 'linux' and platform_machine == 'x86_64'"
+]
+override-dependencies = [
+    "transformers>=5.14.1",
+]
